@@ -1,0 +1,2 @@
+demo1_action:demo2_dr:demo3_plus:demo4_node:multi_robot_scenario:nav_demo:urdf01_rviz:urdf02_gazebo:velodyne_simulator/velodyne_description:velodyne_simulator/velodyne_gazebo_plugins:velodyne_simulator/velodyne_simulator
+-DCATKIN_DEVEL_PREFIX=/home/linzhe/catkin_ws/devel -DCMAKE_INSTALL_PREFIX=/home/linzhe/catkin_ws/install -G Unix Makefiles

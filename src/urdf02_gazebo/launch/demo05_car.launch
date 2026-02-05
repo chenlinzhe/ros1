@@ -1,0 +1,17 @@
+<launch>
+    <!-- 将 Urdf 文件的内容加载到参数服务器 -->
+    <param name="robot_description" command="$(find xacro)/xacro  $(find urdf02_gazebo)/launch/demo06_allcar.xacro" />
+    <!-- 启动 gazebo -->
+
+    <include file="$(find multi_robot_scenario)/launch/empty_world.launch" >
+        <arg name="world_name" value="$(find urdf02_gazebo)/world/myworld/myworld.world" />
+
+    </include>
+
+    <!-- 坐标变换，从support 到 support_depth-->
+    <node pkg="tf2_ros" type="static_transform_publisher" name="static_transform_publisher" args="0 0 0 -1.57 0 -1.57 /support /support_depth" />
+
+
+    <!-- 在 gazebo 中显示机器人模型 -->
+    <node pkg="gazebo_ros" type="spawn_model" name="model" args="-urdf -model mycar -param robot_description"  />
+</launch>

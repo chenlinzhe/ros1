@@ -1,0 +1,17 @@
+<!-- 组合小车底盘与摄像头与雷达 -->
+<robot name="my_car_camera" xmlns:xacro="https://wiki.ros.org/xacro">
+    <xacro:include filename="$(find urdf02_gazebo)/launch/head.xacro" />
+    <xacro:include filename="$(find urdf02_gazebo)/launch/demo005_car.xacro" />
+    <xacro:include filename="$(find urdf02_gazebo)/launch/demo06_camera.xacro" />
+    <xacro:include filename="$(find urdf02_gazebo)/launch/demo06_laser.xacro" />
+    <xacro:include filename="$(find urdf02_gazebo)/launch/move.urdf.xacro" />
+
+    <!-- 摄像头的 xacro 文件 
+    <xacro:include filename="$(find urdf02_gazebo)/launch/info_camera.xacro" />  -->
+
+    <!-- 雷达仿真的 xacro 文件 -->
+    <xacro:include filename="$(find urdf02_gazebo)/launch/info_laser.xacro" />    
+
+     <!-- 深度像机的 xacro 文件 -->
+    <xacro:include filename="$(find urdf02_gazebo)/launch/info_kinetic.xacro" />    
+</robot>

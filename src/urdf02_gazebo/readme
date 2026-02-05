@@ -1,0 +1,13 @@
+roslaunch urdf02_gazebo demo05_car.launch
+export DISPLAY=172.25.128.1:1
+
+launch 文件中node节点中内容，就是可以在控制台执行的命令。
+rviz中，只能保存各选项，并不能保存地图
+
+键盘控制机器人：
+rosrun teleop_twist_keyboard teleop_twist_keyboard.py
+
+地图：先建立，再启动保证节点；
+读取：先启动mapserver，再启动rviz，选择map对应话题
+
+膨胀系数在配置文件costmap_common_params.yaml中可改，全局规划的设大，本地规划的设小，避免假死

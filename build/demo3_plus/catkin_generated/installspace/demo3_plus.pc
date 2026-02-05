@@ -1,0 +1,8 @@
+prefix=/home/linzhe/catkin_ws/install
+
+Name: demo3_plus
+Description: Description of demo3_plus
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -lplus
+Requires: pluginlib roscpp

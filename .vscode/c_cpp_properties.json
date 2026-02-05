@@ -1,0 +1,32 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "path": [
+          "/home/linzhe/DRL-robot-navigation/catkin_ws/src/demo3_plus/include",
+          "/opt/ros/noetic/include",
+          "${workspaceFolder}/**"
+        ],
+        "limitSymbolsToIncludedHeaders": false,
+        "databaseFilename": ""
+      },
+      "includePath": [
+        "/opt/ros/noetic/include/**",
+        "/home/linzhe/DRL-robot-navigation/catkin_ws/src/demo3_plus/include/**",
+        "/home/linzhe/DRL-robot-navigation/catkin_ws/src/demo3_plus/include/demo3_plus",
+        "/home/linzhe/DRL-robot-navigation/catkin_ws/src/demo3_plus/include/demo3_plus/**",
+
+        "/home/linzhe/DRL-robot-navigation/catkin_ws/src/urdf01_rviz/include/**",
+        "/home/linzhe/DRL-robot-navigation/catkin_ws/src/urdf02_gazebo/include/**",
+        "/home/linzhe/DRL-robot-navigation/catkin_ws/src/velodyne_simulator/velodyne_gazebo_plugins/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

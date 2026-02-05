@@ -1,0 +1,8 @@
+prefix=/home/linzhe/catkin_ws/devel
+
+Name: demo4_node
+Description: Description of demo4_node
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

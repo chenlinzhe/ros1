@@ -1,0 +1,8 @@
+prefix=/home/linzhe/catkin_ws/install
+
+Name: demo2_dr
+Description: Description of demo2_dr
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib 
+Requires: 
